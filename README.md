@@ -1,7 +1,8 @@
 # Wi-Fi Router Confession
 
-[![make.fun bounty](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
-[![make.fun repo](https://make.fun/badge/xieerbtanm-ship-it/wifi-router-confession.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/xieerbtanm-ship-it/wifi-router-confession/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/xieerbtanm-ship-it/wifi-router-confession/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
 A one-line entry for the make.fun bounty
 [u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68):
