@@ -20,8 +20,10 @@ python3 main.py
 ```
 
 This writes the line as UTF-8 text to `/output/entry.txt`, creating
-parent directories as needed. The program validates that the entry is
-a single non-empty line within the 280-character limit before writing.
+parent directories as needed. Before writing, the program validates
+that the entry is a single non-empty line, free of double spaces, and
+within the 280-character limit — so a careless future edit fails loudly
+instead of producing an invalid submission.
 
 ## License
 

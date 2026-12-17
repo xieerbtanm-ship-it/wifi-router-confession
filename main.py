@@ -37,6 +37,10 @@ def write_entry(output_path: Path = DEFAULT_OUTPUT) -> Path:
         raise ValueError(
             f"Entry is {len(line)} characters; limit is {MAX_LENGTH}."
         )
+    # Guard against stray surrounding quotes or double spaces creeping
+    # into the confession during future edits.
+    if "  " in line:
+        raise ValueError("Entry must not contain double spaces.")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(line, encoding="utf-8")
     return output_path
